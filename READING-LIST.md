@@ -13,14 +13,6 @@ layout: default
 </center>
 
 # Reading list
-
-(format borrowed from [Data Ethics Club](https://github.com/very-good-science/data-ethics-club))
-
-- ✅ = we've read it
-- 📅 = planned for an upcoming session
-- 📺 = Watching/Listening/Learning material
-- 💸 = open access material
-
 This is a list of books compiled by community suggestions.
 
 If you'd like to make a suggestion for what to read, please do so however you prefer:
@@ -32,66 +24,26 @@ If you'd like to make a suggestion for what to read, please do so however you pr
 
 The organisers then pick a handful of these books and get the community to vote on which should be read at a future event.
 
-## What we have read
-
-| Title | Author | Year | Additional Info |
+Title |Author |Year |Genre |
 |:--|:--|:--|:--|
-| [Artificial Unintelligence: How computers misunderstand the world](https://meredithbroussard.com/books/) | *Meredith Broussard* | 2018 | ✅ [06.12.22, 12:30](./Sessions/2022/12-22-session.md)  |
-| [Atlas of AI: Power, Politics, and the Planetary Costs of Artificial Intelligence](https://yalebooks.co.uk/book/9780300264630/atlas-of-ai/) | *Kate Crawford* | 2022 | ✅ [26.07.2021, 12:30](./Sessions/2021/07-21-session.md)  |
-| [Bad Data: How Governments, Politicians and the Rest of Us Get Misled by Numbers (Hardback)](https://www.hachette.co.uk/titles/georgina-sturge/bad-data/9780349128603/) | *Georgina Sturge* | 2022 | ✅ [28.02.23, 12:00](./Sessions/2023/02-23-session.md) |
-| [Code Dependent: Living in the Shadow of AI](https://www.panmacmillan.com/authors/madhumita-murgia/code-dependent/9781529097306) | *Madhumita Murgia* | 2024 | ✅ [04.09.2024, 13:00](./Sessions/2024/09-24-session.md) |
-| [Counting: How We Use Numbers to Decide What Matters](https://www.goodreads.com/book/show/50489326-counting) | *Deborah Stone* | 2020 | ✅ [31.05.2022, 12:00](./Sessions/2022/05-22-session.md) |
-| [Dark Data: Why What You Don’t Know Matters](https://darkdata.website/) | *David Hand* | 2020 | ✅ [04.06.24, 13:00](./Sessions/2023/06-24-session.md) |
-| [Data Feminism](https://data-feminism.mitpress.mit.edu/) | *Catherine D'Ignazio, Lauren Klein*  | 2020 | 💸 ✅ [28.07.2020, 16:00](./Sessions/2020/07-20-session.md) |
-| [Escape from Model Land: How Mathematical Models Can Lead Us Astray and What We Can Do about It](https://www.ericathompson.co.uk/books/) | *Erica Thompson* | 2019 | ✅ [14.12.23, 12:00](./Sessions/2023/12-23-session.md)  |
-| [Good Data: An Optimist's Guide to Our Digital Future](https://gooddataguide.com/) | *Sam Gilbert* | 2021 | ✅ [19.09.23, 12:00](./Sessions/2023/09-23-session.md)  |
-| [Hello World: How to be Human in the Age of the Machine](https://hannahfry.co.uk/book/hello-world/) | *Hannah Fry* | 2018 | ✅ [15.02.2022, 12:00](./Sessions/2022/02-22-session.md) |
-| [Invisible Women: Exposing Data Bias in a World Designed for Men](https://carolinecriadoperez.com/book/invisible-women/) | *Caroline Criado Perez* | 2019 | ✅ [06.09.22, 12:00](./Sessions/2022/09-22-session.md) |
-| [Privacy is Power](https://www.penguin.co.uk/books/442343/privacy-is-power-by-carissa-veliz/9780552177719) | *Carissa Véliz* | 2020 | ✅ [11.11.25, 12:00; 26.11.25 13:00](./Sessions/2025/11-25-session.md) |
-| [Supremacy](https://www.panmacmillan.com/authors/parmy-olson/supremacy/9781035038220) | *Parmy Olson* | 2024 | ✅ [29.04.25, 13:00; 14.05.25, 12:30](./Sessions/2025/04-25-session.md) |
-| [Technology is Not Neutral: A Short Guide to Technology Ethics](https://www.harebrain.co/books) | *Stephanie Hare* | 2022 | ✅ [07.03.24, 12:00](./Sessions/2024/03-24-session.md) |
-| [The Alignment Problem: Machine Learning and Human Values](https://wwnorton.com/books/9780393635829) | *Brian Christian* | 2021 | ✅ [03.12.2024, 13:30](./Sessions/2024/12-24-session.md) |
-| [Weapons of Math Destruction: How Big Data Increases Inequality and Threatens Democracy](https://mathbabe.org/) | *Cathy O'Neil* | 2016 | ✅ [15.05.23, 12:00](./Sessions/2023/05-23-session.md) |
-
-## On our radar
-
-| Title | Author | Year | Additional Info |
-|:--|:--|:--|:--|
-| [AI Needs You](https://press.princeton.edu/books/hardcover/9780691244877/ai-needs-you) | *Verity Harding* | 2024 | |
-| [AI Snake Oil: What Artificial Intelligence Can Do, What It Can’t, and How to Tell the Difference](https://www.aisnakeoil.com/) | *Arvind Narayanan and Sayash Kapoor* | 2024 | |
-| [Algorithms of Oppression](https://safiyaunoble.com/research-writing/) | *Safiya Noble* | 2018 | |
-| [Automating Inequality: How High-Tech Tools Profile, Police and Punish the Poor](https://virginia-eubanks.com/automating-inequality/) | *Virginia Eubanks* | 2018 | |
-| [Coders: Who They Are, What They Think and How They Are Changing Our World](https://www.clivethompson.net/) | *Clive Thompson* | 2019 | |
-| [Co-Intelligence: Living and Working with AI](https://www.penguin.co.uk/books/460207/co-intelligence-by-mollick-ethan/9780753560778) | *Ethan Mollick* | 2024 | |
-| [Data and Society: A Critical Introduction](https://uk.sagepub.com/en-gb/eur/data-and-society/book269709) | *Anne Beaulieu and Sabina Leonelli* | 2021 | |
-| [Data Action: Using data for public good](https://mitpress.mit.edu/9780262545310/data-action/) | *Sarah Williams* | 2020 | |
-| [Deepfakes and the Infocalypse: What You Urgently Need To Know](https://ninaschick.org/deepfakes/) | *Nina Schick* | 2020 | |
-| [Deep Medicine](https://drerictopol.com/portfolio/deep-medicine/) | *Eric Topol* | 2019 | |
-| [Don't Be Evil: The Case Against Big Tech](https://www.ranaforoohar.com/dontbeevil) | *Rana Foroohar* | 2019 | |
-| [Ethics of Digital Well-Being](https://link.springer.com/book/10.1007/978-3-030-50585-1) | *Luciano Floridi* | 2020 | |
-| [Exponential: Order and Chaos in an Age of Accelerating Technology](https://www.exponentialview.co/p/my-book) | *Azeem Azhar* | 2021 | |
-| [Factfulness: Ten reasons we're wrong about the world](https://www.goodreads.com/en/book/show/34890015) | *Hans Rosling* | 2018 | |
-| [Homo Deus: A Brief History of Tomorrow](https://www.ynharari.com/book/homo-deus/) | *Yuval Noah Harari* | 2015 | |
-| [How Charts Lie](https://albertocairo.com/) | *Alberto Cairo* | 2019 | |
-| [How to Read Numbers: A Guide to Statistics in the News (and Knowing When to Trust Them)](https://www.howtoreadnumbers.com/) | *Tom Chivers, David Chivers* | 2021 | |
-| [Human Compatible: AI and the Problem of Control](https://www.penguin.co.uk/books/307948/human-compatible-by-russell-stuart/9780141987507) | *Stuart Russell* | 2019 | |
-| [More than a Glitch: Confronting Race, Gender, and Ability Bias in Tech](https://meredithbroussard.com/books/) | *Meredith Broussard* | 2023 | |
-| [Naked Statistics: Stripping the Dread from the Data](https://www.goodreads.com/en/book/show/17986418) | *Charles Wheelan* | 2012 | |
-| [Practical Data Ethics](https://ethics.fast.ai/)  | *fast.ai* | | 📺 |
-| [Privacy is Power: Why and How You Should Take Back Control of Your Data](https://www.carissaveliz.com/books) | *Carissa Véliz* | 2020 | |
-| [Queer Data: Using Gender, Sex and Sexuality Data for Action](https://kevinguyan.com/queer-data/) | *Kevin Guyan* | 2022 | |
-| [Scary smart: the future of artificial intelligence and how you can save our world](https://www.mogawdat.com/scary-smart) | *Mo Gawdat* | 2021 | |
-| [Superintelligence: Paths, Dangers, Strategies](https://nickbostrom.com/) | *Nick Bostrom* | 2014 | |
-| [Technically Wrong: Sexist Apps, Biased Algorithms, and Other Threats of Toxic Tech](https://www.sarawb.com/books) | *Sara Wachter-Boettch* | 2017 | |
-| [The Age of Surveillance Capitalism: The Fight for a Human Future at the New Frontier of Power](https://shoshanazuboff.com/book/about/) | *Shosana Zuboff* | 2018 | |
-| [The Coming Wave: Technology, Power and The Twenty-first Century’s Greatest Dilemma](https://www.the-coming-wave.com/) | *Mustafa Suleyman and Michael Bhaskar* | 2023 | |
-| [The Digital Republic: On Freedom and Democracy in the 21st Century](https://www.bloomsbury.com/uk/digital-republic-9781526650412/) | *Jamie Susskind* | 2022 | |
-| [The Ethical Algorithm: The Science of Socially Aware Algorithm Design](https://global.oup.com/academic/product/the-ethical-algorithm-9780190948207) | *Michael Keens, Aaron Roth* | 2019 | |
-| [The Official History of Britain: Our Story in Numbers as Told by the Office For National Statistics](https://www.bibliophilebooks.com/officialhistoryofbritain) | *Boris Starling and D. Bradbury*| 2020 | |
-| [The Signal and The Noise](https://www.goodreads.com/book/show/13588394-the-signal-and-the-noise) | *Nate Silver* | 2012 | |
-| [The Smart Wife: Why Siri, Alexa, and Other Smart Home Devices Need a Feminist Reboot](https://mitpress.mit.edu/9780262542791/the-smart-wife/) | *Jenny Kennedy and Yolande Strengers* | 2020 | |
-| [The Truth Detective: How to make sense of a world that doesn't add up](https://timharford.com/books/truthdetective/) | *Tim Harford* | 2023 | |
-| [The Unaccountability Machine: Why Big Systems Make Terrible Decisions](https://profilebooks.com/work/the-unaccountability-machine/) | *Dan Davies*| 2024 | |
-| [Unmasking AI: My Mission to Protect What Is Human in a World of Machines](https://www.unmasking.ai/) | *Joy Buolamwini* | 2023 | |
-| [We The People: A Playbook for Data Ethics in a Democratic Society](https://technicspub.com/we-the-people/) | *Kathy Rondon* | 2022 | |
-| [Your Computer Is On Fire](https://direct.mit.edu/books/edited-volume/5044/Your-Computer-Is-on-Fire) | *Edited by Thomas S. Mullaney, Benjamin Peters, Mar Hicks, Kavita Philip* | 2021 | 💸 |
+| <a target="_blank" href="https://www.versobooks.com/en-gb/products/3381-deep-unlearning">Deep Unlearning: The Rise of AI and the Radicalization of a Tech Idealist</a>                                          | Timnit Gebru            |   2027 | Non-fiction |
+| <a target="_blank" href="https://www.simonandschuster.co.uk/books/The-Nerd-Reich/Gil-Duran/9781398555921">The Nerd Reich: Silicon Valley Fascism and the War on Democracy</a>                                   | Gil Duran               |   2026 | Non-fiction |
+| <a target="_blank" href="https://profilebooks.com/work/what-if-we-got-ai-right/">What if we got AI right? How to stop catastrophising and build an ethical future</a>                                           | Eleanor Drage           |   2026 | Non-fiction |
+| <a target="_blank" href="https://swiftpress.com/book/prophecy/">Prophecy: Prediction, Power and the Fight for the Future, from Ancient Oracles to AI</a>                                                        | Carissa V?liz           |   2026 | Non-fiction |
+| <a target="_blank" href="https://www.hachette.co.uk/titles/sherry-turkle-2/artificial-intimacy/9780349136899/">Artificial Intimacy</a>                                                                          | Sherry Turkle           |   2026 | Non-fiction |
+| <a target="_blank" href="https://www.penguin.co.uk/books/475950/how-to-talk-to-ai-by-bartlett-jamie/9780753561980">How to Talk to AI (And How Not To)</a>                                                       | Jamie Bartlett          |   2026 | Non-fiction |
+| <a target="_blank" href="https://www.penguin.co.uk/books/469677/dont-burn-anyone-at-the-stake-today-by-alderman-naomi/9781405981392">Don't Burn Anyone at the Stake Today</a>                                   | Naomi Alderman          |   2026 | Non-fiction |
+| <a target="_blank" href="https://www.penguin.co.uk/books/483176/the-rise-and-fall-of-the-artificial-state-by-lepore-jill/9780241836552">The Rise and Fall of the Artificial State</a>                           | Jill Lepore             |   2026 | Non-fiction |
+| <a target="_blank" href="https://granta.com/products/transcription/">Transcription</a>                                                                                                                          | Ben Lerner              |   2026 | Fiction     |
+| <a target="_blank" href="https://wwnorton.com/books/project-maven">Project Maven: A Marine Colonel, His Team, and the Dawn of AI Warfare</a>                                                                    | Katrina Manson          |   2026 | Non-fiction |
+| <a target="_blank" href="https://www.penguin.co.uk/books/461432/the-infinity-machine-by-mallaby-sebastian/9780241703564">The Infinity Machine. Demis Hassabis, DeepMind and the Quest for Superintelligence</a> | Sebastian Mallaby       |   2026 | Non-fiction |
+| <a target="_blank" href="https://www.panmacmillan.com/authors/adrian-tchaikovsky/service-model/9781035045686">Service Model</a>                                                                                 | Adrian Tchaikovsky      |   2025 | Fiction     |
+| <a target="_blank" href="https://press.uchicago.edu/ucp/books/book/chicago/U/bo252799883.html">The Unaccountability Machine: Why Big Systems Make Terrible Decisions</a>                                        | Dan Davies              |   2025 | Non-fiction |
+| <a target="_blank" href="https://www.penguin.co.uk/books/460891/these-strange-new-minds-by-summerfield-christopher/9781405966160">These Strange New Minds</a>                                                   | Christopher Summerfield |   2025 | Non-fiction |
+| <a target="_blank" href="https://global.oup.com/academic/product/the-ai-mirror-9780197759066?cc=gb&lang=en&">The AI Mirror</a>                                                                                  | Shannon Vallor          |   2024 | Non-fiction |
+| <a target="_blank" href="https://www.politybooks.com/bookdetail?book_slug=non-things-upheaval-in-the-lifeworld--9781509551699">Non-Things: Upheaval in the Life World</a>                                       | Byung-Chul Han          |   2022 | Non-fiction |
+| <a target="_blank" href="https://www.faber.co.uk/product/9780571245161-zed/">Zed</a>                                                                                                                            | Joanna Kavenna          |   2021 | Fiction     |
+| <a target="_blank" href="https://gerrymcgovern.com/books/world-wide-waste/">World Wide Waste</a>                                                                                                                | Gerry McGovern          |   2020 | Non-fiction |
+| <a target="_blank" href="https://www.penguin.co.uk/books/196469/the-circle-by-eggers-dave/9780241146507">The Circle</a>                                                                                         | Dave Eggers             |   2014 | Fiction     |
+| <a target="_blank" href="https://yalebooks.yale.edu/book/9780300078152/seeing-like-a-state/">Seeing Like a State</a>                                                                                            | James C. Scott          |   1999 | Non-fiction |
+| <a target="_blank" href="https://www.penguinrandomhouse.com/books/132784/technopoly-by-neil-postman/">Technopoly: The Surrender of Culture to Technology</a>                                                    | Neil Postman            |   1992 | Non-fiction |
